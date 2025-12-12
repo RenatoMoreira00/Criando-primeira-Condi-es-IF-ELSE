@@ -1,9 +1,9 @@
 public class Condições {
-    public static void maiN(String[] argsa) {
+    public static void main(String[] args) {
         
-        int ideadde = 16;
+        int idade = 16;
 
-        If (idade >=18){
+        if (idade >=18) {
             System.out.println("Maior de idade");
         } else {
             System.out.println("Menor de idade");
